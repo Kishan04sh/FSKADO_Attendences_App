@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "567056175061",
+    "project_id": "fskdo-bdc44",
+    "storage_bucket": "fskdo-bdc44.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:567056175061:android:13714e0a4e4094e3ec775c",
+        "android_client_info": {
+          "package_name": "com.FSKADO.fskado"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "567056175061-bc6i40rd6ckoqslqfddn6slhfchtfbab.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.FSKADO.fskado",
+            "certificate_hash": "7b2dba698ef734d8b2d90127bc166bac9c85685d"
+          }
+        },
+        {
+          "client_id": "567056175061-vbvd3mcegunkqaisunr7ug5o3q5ng7ft.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNHjqDICxjRj_M4wD8hGAank3p8Q4mf4Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "567056175061-vbvd3mcegunkqaisunr7ug5o3q5ng7ft.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "567056175061-aisrgt2bc8fiodps79a6u66kipfl0259.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.FSKADO.fskado"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
